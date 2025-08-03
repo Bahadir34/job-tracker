@@ -1,0 +1,77 @@
+{
+  "jobs": [
+    {
+      "position": "Data Analyst",
+      "company": "Coca Cola",
+      "location": "Menlo Park",
+      "status": "Pending",
+      "type": "Remote",
+      "id": "c1c7f9d1-dcf4-4b51-994f-499f8710f072",
+      "date": "2024-05-02"
+    },
+    {
+      "position": "Product Manager",
+      "company": "IBM",
+      "location": "Redmond",
+      "status": "Pending",
+      "type": "Interview",
+      "id": "5fb295d4-ffe7-48a0-bf1b-a6e4e95020d3",
+      "date": "2025-07-27"
+    },
+    {
+      "position": "Frontend Developer",
+      "company": "Tesla",
+      "location": "Manhattan",
+      "status": "Interview",
+      "type": "Full-time",
+      "interview_date": "2025-05-05",
+      "id": "S2O54pV"
+    },
+    {
+      "id": "a218",
+      "position": "Frontend Developer",
+      "company": "Udemig",
+      "location": "New York",
+      "status": "Interview",
+      "type": "Full-time",
+      "interview_date": "2025-08-07"
+    },
+    {
+      "id": "31bf",
+      "position": "Frontend Developer",
+      "company": "Udemig",
+      "location": "New York",
+      "status": "Interview",
+      "type": "Part-time",
+      "accept_date": "2025-07-29",
+      "interview_date": "2025-10-10"
+    },
+    {
+      "id": "06a6",
+      "position": "jib",
+      "company": "job",
+      "location": "job",
+      "status": "Rejected",
+      "type": "Full-time",
+      "rejection_date": "2025-10-10"
+    },
+    {
+      "id": "8e0a",
+      "position": "UX Designer",
+      "company": "Memorial",
+      "location": "Istanbul",
+      "status": "Interview",
+      "type": "Full-time",
+      "interview_date": "2025-10-10"
+    },
+    {
+      "id": "c692",
+      "position": "UI Designer",
+      "company": "Vestel",
+      "location": "Istanbul",
+      "status": "Rejected",
+      "type": "Full-time",
+      "rejection_date": "2025-12-20"
+    }
+  ]
+}
